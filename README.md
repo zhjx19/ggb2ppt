@@ -6,7 +6,7 @@
 
 ## 下载
 
-**最新版安装包在 [Releases](../../releases/latest) 页**，文件名形如 `ggb2ppt-1.2.0.zip`（约 12 MB，**自带 GeoGebra 引擎，装完即用，不需要联网**）。
+**最新版安装包在 [Releases](../../releases/latest) 页**，文件名形如 `ggb2ppt-1.2.1.zip`（约 12 MB，**自带 GeoGebra 引擎，装完即用，不需要联网**）。
 
 同一页还有 `SHA256SUMS.txt`，下载后可以核对文件完整性。
 
@@ -118,7 +118,7 @@ WPS 演示的功能区（挂在「视图」之后——WPS 的选项卡条本来
 PowerShell 里对着解压目录跑：
 
 ```powershell
-Get-FileHash .\ggb2ppt-1.2.0.zip -Algorithm SHA256
+Get-FileHash .\ggb2ppt-<版本>.zip -Algorithm SHA256
 Get-Content .\SHA256SUMS.txt
 ```
 
