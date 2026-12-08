@@ -6,9 +6,15 @@
 
 ## 演示视频
 
-[![看 3 分钟演示](media/cover.jpg)](https://cdn.jsdelivr.net/gh/zhjx19/ggb2ppt@main/media/ggb2ppt-promo-web.mp4)
+![拖 C 点、拖 θ 滑块](media/demo.gif)
 
-3 分半的实拍：在 PowerPoint / WPS 里插入课件、按 F5、当场拖滑块。仓库里这份是压过的网页版（720p，11 MB，点上面的图直接在浏览器里播）；完整 1080p 原片见 [Releases](https://github.com/zhjx19/ggb2ppt/releases/download/v1.2.1/ggb2ppt-promo.mp4)。
+上面是 14 秒片段，README 里直接循环播放（拖 C 点看面积和、拖 θ 滑块看曲面实时变）。
+
+[![点这里看完整版](media/cover.jpg)](media/ggb2ppt-promo-web.mp4)
+
+完整版 3 分半：点封面打开 [720p 网页版（11 MB）](media/ggb2ppt-promo-web.mp4)，或下载 [1080p 原片（42 MB）](https://github.com/zhjx19/ggb2ppt/releases/download/v1.2.1/ggb2ppt-promo.mp4)。
+
+> GitHub 的 README 不支持内嵌播放器，点链接是打开文件（能直接下载到本地播放）。
 
 示例课件在 [`demo/`](demo)：`demo.pptx` 加「勾股定理」「单叶双曲面」两个 `.ggb`，下载后可以直接拿来试。
 
@@ -17,6 +23,8 @@
 **最新版安装包在 [Releases](../../releases/latest) 页**，文件名形如 `ggb2ppt-1.2.1.zip`（约 12 MB，**自带 GeoGebra 引擎，装完即用，不需要联网**）。
 
 同一页还有 `SHA256SUMS.txt`，下载后可以核对文件完整性。
+
+买之前想先把功能和授权规则看清楚：**[《购买与使用说明》（Word，105 KB）](docs/购买与使用说明.docx)**。
 
 > 国内直连 GitHub 慢的话，可走购买页上的蓝奏云 / 百度网盘链接，包是完全相同的构建。
 
