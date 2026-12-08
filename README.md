@@ -4,6 +4,14 @@
 
 仅支持 Windows；PowerPoint 2016 及以上；WPS 演示 12.1 及以上。
 
+## 演示视频
+
+[![看 3 分钟演示](media/cover.jpg)](https://cdn.jsdelivr.net/gh/zhjx19/ggb2ppt@main/media/ggb2ppt-promo-web.mp4)
+
+3 分半的实拍：在 PowerPoint / WPS 里插入课件、按 F5、当场拖滑块。仓库里这份是压过的网页版（720p，11 MB，点上面的图直接在浏览器里播）；完整 1080p 原片见 [Releases](https://github.com/zhjx19/ggb2ppt/releases/download/v1.2.1/ggb2ppt-promo.mp4)。
+
+示例课件在 [`demo/`](demo)：`demo.pptx` 加「勾股定理」「单叶双曲面」两个 `.ggb`，下载后可以直接拿来试。
+
 ## 下载
 
 **最新版安装包在 [Releases](../../releases/latest) 页**，文件名形如 `ggb2ppt-1.2.1.zip`（约 12 MB，**自带 GeoGebra 引擎，装完即用，不需要联网**）。
