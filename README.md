@@ -10,10 +10,6 @@
 
 <sub>▶ <a href="https://zhjx19.github.io/ggb2ppt/video/">在线播放 3 分半宣传片</a> · <a href="media/ggb2ppt-promo-web.mp4">下载 720p（11 MB）</a> · <a href="https://github.com/zhjx19/ggb2ppt/releases/download/v1.2.1/ggb2ppt-promo.mp4">1080p 原片（42 MB）</a></sub>
 
-下面这 14 秒不用点，直接循环：拖 C 点看面积和，拖 θ 滑块看曲面实时变。
-
-![拖 C 点、拖 θ 滑块](media/demo.gif)
-
 示例课件在 [`demo/`](demo)：`demo.pptx` 加「勾股定理」「单叶双曲面」两个 `.ggb`，下载后可以直接拿来试。
 
 ## 下载
